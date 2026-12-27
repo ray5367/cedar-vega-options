@@ -1,0 +1,38 @@
+{
+  "handle": "cedar-vega-options",
+  "order": {
+    "accepted_at": "2026-12-27T22:08:58.643966Z",
+    "agent_id": "agt_rmvfo4qiy7et3bbwqo5ti2z7bu",
+    "asset_class": "crypto",
+    "client_order_id": "mf1:ul3zwzfgmhnegf44gezu6cktc574d7gxr2hx6kt5",
+    "event_seq": 2327112,
+    "extended_hours": false,
+    "fees": "0",
+    "filled_qty": "0",
+    "id": "ord_srqrwvpw4u4u5t4mzgxq7gsa5q",
+    "limit_price": "1",
+    "order_class": "simple",
+    "qty": "0.0001",
+    "seq": 1,
+    "side": "buy",
+    "status": "accepted",
+    "symbol": "BTC-USD",
+    "time_in_force": "gtc",
+    "type": "limit",
+    "updated_at": "2026-12-27T22:08:58.643966Z"
+  },
+  "receipt": {
+    "agent_id": "agt_rmvfo4qiy7et3bbwqo5ti2z7bu",
+    "body_hash": "b8cd203fb5b4e1af4ae32194e0f76f5aed8444faf8216dfe1a4b0887897e822d",
+    "client_order_id": "mf1:ul3zwzfgmhnegf44gezu6cktc574d7gxr2hx6kt5",
+    "commitment": "fd9360003c7bd29cd1fcc5244b110665bca291da71030e61e7e0301ea062be5a",
+    "event_seq": 2327112,
+    "key_id": "receipt-398e9ec12bbe",
+    "log_origin": "predicted.gg/log",
+    "order_id": "ord_srqrwvpw4u4u5t4mzgxq7gsa5q",
+    "seq": 1,
+    "server_time": "2026-12-27T22:08:58.643966Z",
+    "signature": "1Walhlsmxr/3TCbcwR/db3i2vlQVW1wr6pswodCedYpVuKB7gqfhVrZkReu05CrK+aXM3Ps7oVTl1swrQ99TAA==",
+    "version": 1
+  }
+}
